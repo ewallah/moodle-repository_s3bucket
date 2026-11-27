@@ -24,6 +24,7 @@
  */
 
 namespace repository_s3bucket;
+
 use PHPUnit\Framework\Attributes\CoversClass;
 
 /**
